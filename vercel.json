@@ -1,0 +1,114 @@
+{
+  "redirects": [
+    {
+      "source": "/services/tax-planning/:path*",
+      "destination": "/services/income-tax/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/about/team/:path*",
+      "destination": "/about-us/leadership",
+      "permanent": true
+    },
+    {
+      "source": "/services/income-tax-practice",
+      "destination": "/services/income-tax",
+      "permanent": true
+    },
+    {
+      "source": "/services/gst-compliance",
+      "destination": "/services/gst-services",
+      "permanent": true
+    },
+    {
+      "source": "/services/audit-assurance",
+      "destination": "/services/income-tax/tax-audit",
+      "permanent": true
+    },
+    {
+      "source": "/services/corporate-advisory",
+      "destination": "/services/corporate-law",
+      "permanent": true
+    },
+    {
+      "source": "/services/corporate-law/audit-assurance",
+      "destination": "/services/income-tax/tax-audit",
+      "permanent": true
+    },
+    {
+      "source": "/services/corporate-law/advisory",
+      "destination": "/services/corporate-law",
+      "permanent": true
+    },
+    {
+      "source": "/chartered-accuntant",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/charted-accountant",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/chartered-accountant-pune",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ca-firm-pune",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/industries",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/industries/agriculture",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/industries/bfsi",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/industries/logistics",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/industries/it-ites",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/industries/:path*",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-chartered-accountant-in-pune-complete-guide",
+      "destination": "/blog/how-to-choose-a-chartered-accountant-in-pune",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" }
+      ]
+    }
+  ]
+}
